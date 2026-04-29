@@ -86,7 +86,7 @@ public class KampusFragment extends Fragment {
         _webView.addJavascriptInterface(new WebAppInterface(), "Android");
         _webView.setWebViewClient(new WebViewClient());
 
-        _webView.loadUrl("https://stmikpontianak.ac.id");
+        _webView.loadUrl("https://stmikpontianak.cloud/011100862/angular011100862");
 
 
 
